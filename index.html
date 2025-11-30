@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JASA LOGO FIN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a7a4a 0%, #0d5c36 100%);
+            color: white;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background-color: rgba(21, 108, 61, 0.8);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            color: #e6f7ef;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #c8f0dc;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .service-item {
+            background-color: rgba(30, 138, 85, 0.9);
+            padding: 25px 15px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .service-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            background-color: rgba(30, 138, 85, 1);
+        }
+        
+        .service-item i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #e6f7ef;
+        }
+        
+        .service-item h3 {
+            font-size: 1.2rem;
+        }
+        
+        .pricing {
+            background-color: rgba(21, 108, 61, 0.8);
+            padding: 40px 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #e6f7ef;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .price-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .price-item {
+            background-color: rgba(30, 138, 85, 0.9);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .price-item:hover {
+            transform: scale(1.03);
+            background-color: rgba(30, 138, 85, 1);
+        }
+        
+        .price-item h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            color: #e6f7ef;
+        }
+        
+        .price-item .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ffd166;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        
+        .portfolio {
+            margin-bottom: 40px;
+        }
+        
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+        
+        .logo-item {
+            background-color: rgba(30, 138, 85, 0.9);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            aspect-ratio: 1/1;
+        }
+        
+        .logo-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        .logo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .order-section {
+            text-align: center;
+            padding: 50px 0;
+        }
+        
+        .order-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            padding: 20px 45px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            margin-bottom: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .order-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+        }
+        
+        .order-btn i {
+            font-size: 1.8rem;
+        }
+        
+        .note {
+            background-color: rgba(30, 138, 85, 0.9);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+            text-align: center;
+            font-style: italic;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .note i {
+            margin-right: 10px;
+            color: #ffd166;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            background-color: rgba(21, 108, 61, 0.8);
+            border-radius: 15px;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title {
+                font-size: 1.7rem;
+            }
+            
+            .services {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+            
+            .service-item {
+                padding: 20px 10px;
+            }
+            
+            .order-btn {
+                padding: 18px 35px;
+                font-size: 1.3rem;
+            }
+            
+            .price-list {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .services {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .logo-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .order-btn {
+                padding: 15px 30px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JASA LOGO FIN</h1>
+            <p class="tagline">Solusi Profesional untuk Kebutuhan Logo Bisnis Anda</p>
+        </header>
+        
+        <section class="services">
+            <div class="service-item">
+                <i class="fas fa-user-circle"></i>
+                <h3>JASA LOGO PROFILE</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-image"></i>
+                <h3>JASA LOGO BANNER</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-qrcode"></i>
+                <h3>JASA LOGO QRIS</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>JASA LOGO FEE REKBER</h3>
+            </div>
+            <div class="service-item">
+                <i class="fas fa-power-off"></i>
+                <h3>JASA LOGO TRX ON/OFF</h3>
+            </div>
+        </section>
+        
+        <section class="pricing">
+            <h2 class="section-title">PRICELIST</h2>
+            <div class="price-list">
+                <div class="price-item">
+                    <h3>JASLOG PROFILE</h3>
+                    <p class="price">4-5K</p>
+                </div>
+                <div class="price-item">
+                    <h3>JASLOG BANNER</h3>
+                    <p class="price">4-5K</p>
+                </div>
+                <div class="price-item">
+                    <h3>JASLOG QRIS</h3>
+                    <p class="price">4-5K</p>
+                </div>
+                <div class="price-item">
+                    <h3>JASLOG FEE REKBER</h3>
+                    <p class="price">5-6K</p>
+                </div>
+                <div class="price-item">
+                    <h3>JASLOG TRX ON/OFF</h3>
+                    <p class="price">5-6K</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="portfolio">
+            <h2 class="section-title">HASIL LOGO KAMI</h2>
+            <div class="logo-grid">
+                <div class="logo-item">
+                    <img src="https://files.catbox.moe/z37oq7.png" alt="Logo 1">
+                </div>
+                <div class="logo-item">
+                    <img src="https://files.catbox.moe/y15lbm.png" alt="Logo 2">
+                </div>
+                <div class="logo-item">
+                    <img src="https://files.catbox.moe/7uia91.png" alt="Logo 3">
+                </div>
+                <div class="logo-item">
+                    <img src="https://files.catbox.moe/9lv9lu.png" alt="Logo 4">
+                </div>
+                <div class="logo-item">
+                    <img src="https://files.catbox.moe/8zclip.png" alt="Logo 5">
+                </div>
+            </div>
+        </section>
+        
+        <section class="order-section">
+            <a href="https://wa.me/+6281232656849" class="order-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> ORDER SEKARANG
+            </a>
+            <p>Klik tombol di atas untuk langsung chat ke WhatsApp kami</p>
+            
+            <div class="note">
+                <i class="fas fa-clock"></i>
+                <p>Catatan: Proses pembuatan logo (jaslog) memakan waktu 15 menit - 1 jam tergantung request pembeli</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>JASA LOGO FIN &copy; 2025 - Layanan Profesional Pembuatan Logo Cepat dan Berkualitas</p>
+        </footer>
+    </div>
+</body>
+</html>
